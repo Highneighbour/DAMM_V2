@@ -1,0 +1,36 @@
+
+# Anchor
+.anchor
+target/
+node_modules/
+test-ledger/
+.DS_Store
+
+# IDL
+*.so
+*.wasm
+
+# TypeScript
+dist/
+*.tsbuildinfo
+
+# Logs
+*.log
+yarn-error.log
+
+# Environment
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Solana
+test-ledger/
